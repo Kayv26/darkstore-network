@@ -1,0 +1,7 @@
+# OSM downloads (re-fetched by pipeline/fetch_osm.py) and derived caches
+data/
+outputs_dryrun/
+*.log
+__pycache__/
+.pytest_cache/
+.venv/

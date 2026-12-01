@@ -1,0 +1,11 @@
+numpy>=2.0
+pandas>=2.2
+scipy>=1.11
+geopandas>=1.0
+shapely>=2.0
+osmnx>=2.0
+networkx>=3.2
+h3>=4.0
+folium>=0.17
+matplotlib>=3.8
+pytest>=8
