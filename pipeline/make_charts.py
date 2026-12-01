@@ -155,7 +155,7 @@ def static_map():
 
 def interactive_map():
     c = G.geometry.union_all().centroid
-    m = folium.Map(location=[c.y, c.x], zoom_start=11, tiles="cartodbpositron")
+    m = folium.Map(location=[c.y, c.x], zoom_start=11, tiles="OpenStreetMap")
     d = G[["h3", "B_res_x_affluence", "covered_cov90", "ride_min_cov90", "geometry"]].copy()
     d["orders"] = d["B_res_x_affluence"].round(0)
     folium.Choropleth(geo_data=d.to_json(), data=d, columns=["h3", "orders"], key_on="feature.properties.h3",
